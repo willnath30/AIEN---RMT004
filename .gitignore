@@ -1,0 +1,25 @@
+# Hanya file submission Milestone 1 yang ikut repo (README bagian 10, ditambah engine dan shared).
+/*
+!/.gitignore
+
+!/dags/
+/dags/*
+!/dags/dag.py
+
+!/database/
+/database/*
+!/database/schemas/
+/database/schemas/*
+!/database/schemas/bronze.sql
+!/database/schemas/silver.sql
+!/database/schemas/ops.sql
+
+!/pipelines/
+/pipelines/profile_raw.py
+
+!/engine/
+!/shared/
+!/evidence/
+
+__pycache__/
+*.pyc
