@@ -20,6 +20,9 @@
 !/engine/
 !/shared/
 !/evidence/
+/evidence/*
+!/evidence/airflow_run.png
+!/evidence/sample_engine_queries.md
 
 __pycache__/
 *.pyc
