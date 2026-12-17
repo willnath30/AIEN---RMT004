@@ -1,6 +1,7 @@
 # Hanya file submission Milestone 1 yang ikut repo (README bagian 10, ditambah engine dan shared).
 /*
 !/.gitignore
+!/README.md
 
 !/dags/
 /dags/*
